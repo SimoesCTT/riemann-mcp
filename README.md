@@ -1,6 +1,6 @@
 # Riemann-CTT Anomaly MCP
 
-Time-series anomaly detection and forecasting for AI agents, powered by the Riemann-CTT Reservoir (Single mode demo API).
+Car/truck fleet health triage + time-series anomaly/forecasting for AI agents, powered by the Riemann-CTT Reservoir. Per-vehicle baselines; honest SCANIA limits in tool output — triage, not proven diagnostics.
 
 Free tier tools included. US$19/month Pro: Ensemble mode, longer series, higher limits (Stripe link coming — research licence https://payhip.com/b/6zHrs)
 
