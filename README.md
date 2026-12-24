@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.SimoesCTT/riemann-mcp -->
+
 # Riemann-CTT Anomaly MCP
 
 Car/truck fleet health triage + time-series anomaly/forecasting for AI agents, powered by the Riemann-CTT Reservoir. Per-vehicle baselines; honest SCANIA limits in tool output — triage, not proven diagnostics.
