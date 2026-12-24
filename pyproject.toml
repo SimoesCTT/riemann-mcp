@@ -1,5 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name="riemann-mcp"
-version="1.0.0"
-description="Time-series anomaly detection and forecasting for AI agents, powered by the Riemann-CTT Reservoir (Single mode demo API)."
-requires-python=">=3.9"
+name = "riemann-mcp"
+version = "1.0.0"
+description = "Time-series anomaly triage and fleet health checks for AI agents."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+riemann-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
